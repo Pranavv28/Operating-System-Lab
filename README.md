@@ -1,4 +1,4 @@
-readme_content = """# Operating System Lab 💻
+# Operating System Lab 💻
 **Symbiosis Institute of Technology (SIT), Nagpur**
 
 ### 👤 Student Details
