@@ -1,19 +1,16 @@
-# Operating Systems Lab (CSE)
+readme_content = """# Operating System Lab 💻
+**Symbiosis Institute of Technology (SIT), Nagpur**
 
-This repository contains the implementation of core Operating System concepts as part of the academic curriculum.
+### 👤 Student Details
+- **Name:** Pranav Lakhe
+- **PRN:** 24070521248
+- **Course:** Operating System Laboratory
 
-## 🚀 Experiments List
-1.  **Linux Basics** - Navigation and file commands.
-2.  **Process Mgmt** - `ps`, `kill`, and `top` commands.
-3.  **Forking** - Parent and Child process creation.
-4.  **FCFS** - First Come First Served Scheduling.
-5.  **SJF/SRTF** - Shortest Job First (Preemptive & Non-Preemptive).
-6.  **Priority** - Priority Scheduling (Preemptive & Non-Preemptive).
-7.  **Banker's Algorithm** - Deadlock avoidance strategy.
-8.  **FIFO** - First-In-First-Out Page Replacement.
-9.  **Shell Intro** - Variables and arithmetic in Bash.
-10. **Shell Logic** - If-Else conditionals in scripts.
+---
 
-## 🛠️ How to Run
-- For C programs: `gcc filename.c -o output && ./output`
-- For Shell scripts: `chmod +x filename.sh && ./filename.sh`
+### 📝 Repository Overview
+This repository contains the practical assignments and laboratory work for the Operating System course. The scripts and programs demonstrate fundamental OS concepts including shell scripting, process scheduling, memory management, and system administration. 
+
+*Note: All core script files and programs are designated with the PRN identifier `1248` to maintain consistency across submissions.*
+
+---
